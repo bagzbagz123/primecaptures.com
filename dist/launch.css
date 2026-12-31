@@ -403,3 +403,73 @@ input, textarea { border-radius: 5px; }
 @media (prefers-reduced-transparency: reduce) {
   .nav, .button-glass { background: #19191c; backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
+
+/* Featured photographs */
+.nav-shell.at-top .nav:not(.menu-open) {
+  background: transparent; box-shadow: none; border-color: transparent;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+.nav-shell .nav { transition: background .24s, box-shadow .24s; }
+.nav-shell.at-top .nav-links a, .nav-shell.at-top .photo-help { color: white; }
+.nav-shell .button-small, .hero-buttons .button { border-radius: 99px; }
+.nav-shell.at-top .button-small { background: #fff; color: #19151b; }
+.nav-shell.at-top .button-small:hover { background: #ffe2e5; }
+.hero.hero--venue {
+  background: #100c11; display: flex; flex-direction: column; justify-content: center;
+  min-height: max(710px,100svh);
+}
+.hero--venue .hero-image {
+  inset: 0 0 auto auto; width: 65%; height: 100%; object-fit: cover;
+  object-position: center 46%; opacity: 0; filter: none; transition: opacity .55s ease;
+}
+.hero--venue .hero-image.current { opacity: 1; }
+.hero--venue .hero-image:nth-child(3) { object-position: 87% center; }
+.hero--venue .hero-shade {
+  background: linear-gradient(90deg,#100c11 35%,#100c11ce 43%,#100c1180 51%,#100c1100 70%),
+    linear-gradient(180deg,#09050dd6,#09050d70 10%,transparent 25%,transparent 66%,#0d090fed);
+}
+.hero--venue .hero-content { width: 100%; padding: 140px 6vw 130px; }
+.hero--venue h1 { font-size: clamp(58px,7.25vw,116px); margin-top: 24px; line-height: 1; }
+.hero--venue h1 em, .section-wrap h2 span, .section-wrap h2 em {
+  font-family: Georgia, 'Times New Roman', serif; font-style: italic;
+  font-weight: 400; letter-spacing: -.055em;
+}
+.hero--venue h1 em { font-size: 1.035em; color: #fff3ef; }
+.hero--venue .hero-description { max-width: min(435px,42vw); font-size: clamp(16px,1.3vw,19px); color: #ddd7da; }
+.hero-description strong { color: #fff; font-weight: 650; }
+.hero--venue .hero-buttons { gap: 26px; margin-top: 34px; }
+.hero-buttons [data-brand-film] { background: transparent; border: 0; box-shadow: none; padding-inline: 0; gap: 12px; backdrop-filter: none; }
+.hero-buttons .play-icon { width: 36px; height: 36px; border-color: #ffffff88; }
+.hero-buttons [data-brand-film]:hover .play-icon { background: #ffffff33; }
+.hero .hero-bottom { display: flex; justify-content: space-between; align-items: center; border: none; padding: 0; }
+.hero-bottom a { flex-direction: row-reverse; gap: 12px; font-size: 13px; }
+.photo-switch, .photo-status { display: flex; align-items: center; gap: 10px; }
+.photo-switch[hidden] { display:none; }
+.photo-status { font-size: 13px; color: #ddd; margin-right: 14px; font-variant-numeric: tabular-nums; }
+.photo-status b { color: white; }
+.photo-status i { width: 80px; height: 2px; background: #ffffff47; }
+.photo-status i::before { content: ''; display: block; height: 100%; background: white; transform-origin: left; transform: scaleX(var(--progress)); transition: transform .35s; }
+.photo-switch button { width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid #ffffff77; border-radius: 50%; background: #100c111c; color: white; }
+.photo-switch button:hover { background: white; color: #100c11; }
+.photo-switch button:first-of-type svg { transform: rotate(180deg); }
+@media(max-width: 760px) {
+  .hero.hero--venue { min-height: 100svh; justify-content: flex-end; }
+  .hero--venue .hero-image { width: 100%; height: 58%; object-position: center 43%; }
+  .hero--venue .hero-image:nth-child(3) { object-position: 76% 30%; }
+  .hero--venue .hero-shade { background: linear-gradient(#09050dbd,transparent 17%,transparent 28%,#100c11cc 46%,#100c11 58%); }
+  .hero--venue .hero-content { padding: max(35svh,250px) 6vw 24px; }
+  .hero--venue h1 { font-size: min(13.1vw,78px); margin-top: 14px; }
+  .hero--venue .hero-description { max-width: 435px; margin-top: 18px; }
+  .hero--venue .hero-buttons { margin-top: 22px; gap: 8px; }
+  .hero--venue .hero-buttons [data-brand-film] { justify-content: center; }
+  .hero .hero-bottom { margin: 0 6vw; padding-bottom: 20px; gap: 8px; }
+  .hero-bottom a { font-size: 11px; gap: 5px; }
+  .photo-status { margin-right: 0; gap: 5px; font-size: 11px; }
+  .photo-status i { width: 26px; }
+  .photo-switch { gap: 6px; }
+}
+@media(max-width: 365px) { .photo-status { display: none; } }
+@media(prefers-reduced-motion:reduce) {
+  .hero--venue .hero-image, .photo-status i::before, .nav-shell .nav { transition: none; }
+}
+.photo-status .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

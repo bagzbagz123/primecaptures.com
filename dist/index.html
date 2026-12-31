@@ -56,15 +56,16 @@
     ]
   }
   </script>
-  <link rel="icon" href="assets/prime-capture-camera-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/prime-capture-mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/dm-sans-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/manrope-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=a5f050703bf2">
+  <link rel="stylesheet" href="site.css?v=45331675b3ee">
   
   
   
   
   <script id="measurement-script" src="measurement.js?v=4" data-ga-id="G-E1EL7QRDGR" defer></script>
+  <script src="opening.js" defer></script>
   <script src="app.js?v=16" defer></script>
   <script src="mobile-inquiry.js?v=1" defer></script>
   <script src="brand-film.js?v=1" defer></script>
@@ -79,7 +80,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav-shell">
     <nav class="glass nav" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Prime Capture home"><img class="brand-logo" src="assets/prime-capture-camera-logo.svg" width="1940" height="324" alt=""></a>
+      <a class="brand" href="#home" aria-label="Prime Capture home"><img class="brand-logo" src="assets/prime-capture-flash.svg" width="654" height="100" alt=""></a>
       <div class="nav-links" id="navigation"><a href="#experience">How it works</a><a href="#partnership">For your venue</a><a href="#photographs">Photographs</a><a href="#questions">FAQs</a><a class="compact-partner-link" href="#contact" data-partner>Discuss your venue</a><button class="mobile-photo-help" data-photo-help>Help with my photo</button></div>
       <div class="nav-actions"><button class="photo-help" data-photo-help>Photo help <span><svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></button><a class="button button-small button-dark" href="#contact" data-partner>Discuss your venue <span><svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><span></span><span></span></button></div>
     </nav>
@@ -89,18 +90,23 @@
   </div>
   <main id="main">
     <section class="hero hero--venue" id="home" aria-labelledby="hero-title">
-      <img class="hero-image" src="assets/photographer-night.webp" srcset="assets/photographer-night-960.webp 960w, assets/photographer-night.webp 1886w" sizes="100vw" width="1886" height="1447" alt="Photographer capturing a night out with a camera and flash" fetchpriority="high">
+      <img class="hero-image current" src="assets/copper-evening-1400.webp" srcset="assets/copper-evening-900.webp 900w, assets/copper-evening-1400.webp 1400w" sizes="(max-width:760px) 100vw, 65vw" alt="A couple dancing together at Copper 29 in Miami" fetchpriority="high">
+      <img class="hero-image" aria-hidden="true" src="assets/gallery-connection-1200.webp" alt="Two guests smiling together in a restaurant booth" fetchpriority="low">
+      <img class="hero-image" aria-hidden="true" src="assets/photographer-night.webp" srcset="assets/photographer-night-960.webp 960w, assets/photographer-night.webp 1886w" sizes="100vw" width="1886" height="1447" alt="Photographer capturing a night out with a camera and flash" fetchpriority="low">
       <div class="hero-shade"></div>
       <div class="hero-content">
         <p class="eyebrow"><span class="status-dot"></span> MIAMI RESTAURANTS &amp; BARS</p>
         <h1 id="hero-title"><span>Guest photos.</span><em>Printed on-site.</em></h1>
-        <p class="hero-description">We photograph your guests and offer framed prints with your venue’s branding.</p>
-        <p class="hero-share">Your venue earns <strong>20% of photo sales.</strong></p>
+        <p class="hero-description">We photograph guests and frame prints with your venue’s branding. You earn <strong>20% of photo sales</strong> with no upfront cost.</p>
         <div class="hero-buttons"><a class="button button-white" href="#contact" data-partner>Discuss your venue <span><svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a><a class="button button-glass" href="assets/prime-capture-brand-film.mp4?v=3" data-brand-film><span class="play-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg></span> Watch the film</a></div>
-        <ul class="hero-inclusions" aria-label="Included in your partnership" role="list"><li>No upfront cost</li><li>Team &amp; equipment supplied</li></ul>
-        <p class="hero-assurance">No contract commitment.</p>
       </div>
-      <div class="hero-bottom"><span>ON-SITE PHOTOGRAPHY &amp; PRINTING</span><a href="#experience">See how it works <span><svg class="icon icon-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M5 14l7 7 7-7"/></svg></span></a></div>
+      <div class="hero-bottom"><a href="#experience">See how it works <span><svg class="icon icon-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M5 14l7 7 7-7"/></svg></span></a>
+        <div class="photo-switch" role="group" aria-label="Featured photography" hidden>
+          <span class="photo-status" aria-live="polite" aria-atomic="true"><b>01</b><i></i><span class="sr-only"> of </span>03</span>
+          <button type="button" aria-label="Previous photograph"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+          <button type="button" aria-label="Next photograph"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+        </div>
+      </div>
       <div class="hero-location"><span class="location-icon"><svg class="icon icon-location" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M12 6a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></span> Made for Miami <span class="location-line"></span> Built around your guests</div>
     </section>
 
@@ -437,7 +443,7 @@
       </div>
     </section>
   </main>
-  <footer class="footer section-wrap"><div class="footer-main"><a class="brand" href="#home" aria-label="Prime Capture home"><img class="brand-logo" src="assets/prime-capture-camera-logo.svg" width="1940" height="324" alt=""></a><p>A good night. Worth keeping.</p><div><a href="mailto:contact@primecaptures.com">Say hello <svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://www.instagram.com/primecapture_" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><button data-photo-help>Photo help <svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div></div><div class="footer-bottom"><span>© 2026 Prime Capture</span><span>Miami, Florida</span><button class="privacy-link" data-privacy type="button">Privacy &amp; analytics</button></div></footer>
+  <footer class="footer section-wrap"><div class="footer-main"><a class="brand" href="#home" aria-label="Prime Capture home"><img class="brand-logo" src="assets/prime-capture-flash.svg" width="654" height="100" alt=""></a><p>A good night. Worth keeping.</p><div><a href="mailto:contact@primecaptures.com">Say hello <svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://www.instagram.com/primecapture_" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><button data-photo-help>Photo help <svg class="icon icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div></div><div class="footer-bottom"><span>© 2026 Prime Capture</span><span>Miami, Florida</span><button class="privacy-link" data-privacy type="button">Privacy &amp; analytics</button></div></footer>
 
   <dialog id="inquiry-dialog" aria-labelledby="dialog-title">
     <div class="dialog-header"><span class="section-kicker">LET’S CONNECT</span><button class="close-dialog" aria-label="Close inquiry">×</button></div>
